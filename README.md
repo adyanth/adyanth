@@ -42,11 +42,11 @@
 ## :zap: Recent GitHub Activity
   
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#1362](https://github.com/crest-browser/Crest/issues/1362#issuecomment-7230201640) in [crest-browser/Crest](https://github.com/crest-browser/Crest)
-2. ❗ Opened issue [#1363](https://github.com/crest-browser/Crest/issues/1363) in [crest-browser/Crest](https://github.com/crest-browser/Crest)
-3. ❗ Opened issue [#1362](https://github.com/crest-browser/Crest/issues/1362) in [crest-browser/Crest](https://github.com/crest-browser/Crest)
-4. ℹ️ Labeled issue [#1363](https://github.com/crest-browser/Crest/issues/1363) in [crest-browser/Crest](https://github.com/crest-browser/Crest)
-5. ℹ️ Labeled issue [#1362](https://github.com/crest-browser/Crest/issues/1362) in [crest-browser/Crest](https://github.com/crest-browser/Crest)
+1. 💪 Opened PR [#1](https://github.com/adyanth/ConfigHubPlatform/pull/1) in [adyanth/ConfigHubPlatform](https://github.com/adyanth/ConfigHubPlatform)
+2. 💪 Opened PR [#218](https://github.com/ConfigHubPub/ConfigHubPlatform/pull/218) in [ConfigHubPub/ConfigHubPlatform](https://github.com/ConfigHubPub/ConfigHubPlatform)
+3. 🗣 Commented on [#11](https://github.com/ConfigHubPub/Database-Manager/pull/11#issuecomment-7323160138) in [ConfigHubPub/Database-Manager](https://github.com/ConfigHubPub/Database-Manager)
+4. 💪 Opened PR [#1](https://github.com/adyanth/Database-Manager/pull/1) in [adyanth/Database-Manager](https://github.com/adyanth/Database-Manager)
+5. 💪 Opened PR [#11](https://github.com/ConfigHubPub/Database-Manager/pull/11) in [ConfigHubPub/Database-Manager](https://github.com/ConfigHubPub/Database-Manager)
 <!--END_SECTION:activity-->
 
 </details>
