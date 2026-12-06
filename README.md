@@ -42,11 +42,11 @@
 ## :zap: Recent GitHub Activity
   
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#1](https://github.com/adyanth/ConfigHubPlatform/pull/1) in [adyanth/ConfigHubPlatform](https://github.com/adyanth/ConfigHubPlatform)
-2. 💪 Opened PR [#218](https://github.com/ConfigHubPub/ConfigHubPlatform/pull/218) in [ConfigHubPub/ConfigHubPlatform](https://github.com/ConfigHubPub/ConfigHubPlatform)
-3. 🗣 Commented on [#11](https://github.com/ConfigHubPub/Database-Manager/pull/11#issuecomment-7323160138) in [ConfigHubPub/Database-Manager](https://github.com/ConfigHubPub/Database-Manager)
-4. 💪 Opened PR [#1](https://github.com/adyanth/Database-Manager/pull/1) in [adyanth/Database-Manager](https://github.com/adyanth/Database-Manager)
-5. 💪 Opened PR [#11](https://github.com/ConfigHubPub/Database-Manager/pull/11) in [ConfigHubPub/Database-Manager](https://github.com/ConfigHubPub/Database-Manager)
+1. 🗣 Commented on [#92](https://github.com/HamzaYslmn/Forza-Horizon-DualSense-Python/issues/92#issuecomment-7450388979) in [HamzaYslmn/Forza-Horizon-DualSense-Python](https://github.com/HamzaYslmn/Forza-Horizon-DualSense-Python)
+2. ❗ Opened issue [#92](https://github.com/HamzaYslmn/Forza-Horizon-DualSense-Python/issues/92) in [HamzaYslmn/Forza-Horizon-DualSense-Python](https://github.com/HamzaYslmn/Forza-Horizon-DualSense-Python)
+3. ℹ️ Labeled issue [#27](https://github.com/FaserF/youtube-jellyfin/issues/27) in [FaserF/youtube-jellyfin](https://github.com/FaserF/youtube-jellyfin)
+4. ❗ Opened issue [#27](https://github.com/FaserF/youtube-jellyfin/issues/27) in [FaserF/youtube-jellyfin](https://github.com/FaserF/youtube-jellyfin)
+5. 💪 Opened PR [#1](https://github.com/adyanth/ConfigHubPlatform/pull/1) in [adyanth/ConfigHubPlatform](https://github.com/adyanth/ConfigHubPlatform)
 <!--END_SECTION:activity-->
 
 </details>
