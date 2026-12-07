@@ -42,11 +42,11 @@
 ## :zap: Recent GitHub Activity
   
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#92](https://github.com/HamzaYslmn/Forza-Horizon-DualSense-Python/issues/92#issuecomment-7450388979) in [HamzaYslmn/Forza-Horizon-DualSense-Python](https://github.com/HamzaYslmn/Forza-Horizon-DualSense-Python)
-2. ❗ Opened issue [#92](https://github.com/HamzaYslmn/Forza-Horizon-DualSense-Python/issues/92) in [HamzaYslmn/Forza-Horizon-DualSense-Python](https://github.com/HamzaYslmn/Forza-Horizon-DualSense-Python)
-3. ℹ️ Labeled issue [#27](https://github.com/FaserF/youtube-jellyfin/issues/27) in [FaserF/youtube-jellyfin](https://github.com/FaserF/youtube-jellyfin)
-4. ❗ Opened issue [#27](https://github.com/FaserF/youtube-jellyfin/issues/27) in [FaserF/youtube-jellyfin](https://github.com/FaserF/youtube-jellyfin)
-5. 💪 Opened PR [#1](https://github.com/adyanth/ConfigHubPlatform/pull/1) in [adyanth/ConfigHubPlatform](https://github.com/adyanth/ConfigHubPlatform)
+1. 🗣 Commented on [#92](https://github.com/HamzaYslmn/Forza-Horizon-DualSense-Python/issues/92#issuecomment-7467660680) in [HamzaYslmn/Forza-Horizon-DualSense-Python](https://github.com/HamzaYslmn/Forza-Horizon-DualSense-Python)
+2. 🗣 Commented on [#92](https://github.com/HamzaYslmn/Forza-Horizon-DualSense-Python/issues/92#issuecomment-7467488883) in [HamzaYslmn/Forza-Horizon-DualSense-Python](https://github.com/HamzaYslmn/Forza-Horizon-DualSense-Python)
+3. 🗣 Commented on [#92](https://github.com/HamzaYslmn/Forza-Horizon-DualSense-Python/issues/92#issuecomment-7467442266) in [HamzaYslmn/Forza-Horizon-DualSense-Python](https://github.com/HamzaYslmn/Forza-Horizon-DualSense-Python)
+4. ℹ️ Labeled issue [#6200](https://github.com/iv-org/invidious/issues/6200) in [iv-org/invidious](https://github.com/iv-org/invidious)
+5. ❗ Opened issue [#6200](https://github.com/iv-org/invidious/issues/6200) in [iv-org/invidious](https://github.com/iv-org/invidious)
 <!--END_SECTION:activity-->
 
 </details>
