@@ -42,11 +42,11 @@
 ## :zap: Recent GitHub Activity
   
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#92](https://github.com/HamzaYslmn/Forza-Horizon-DualSense-Python/issues/92#issuecomment-7467660680) in [HamzaYslmn/Forza-Horizon-DualSense-Python](https://github.com/HamzaYslmn/Forza-Horizon-DualSense-Python)
-2. 🗣 Commented on [#92](https://github.com/HamzaYslmn/Forza-Horizon-DualSense-Python/issues/92#issuecomment-7467488883) in [HamzaYslmn/Forza-Horizon-DualSense-Python](https://github.com/HamzaYslmn/Forza-Horizon-DualSense-Python)
-3. 🗣 Commented on [#92](https://github.com/HamzaYslmn/Forza-Horizon-DualSense-Python/issues/92#issuecomment-7467442266) in [HamzaYslmn/Forza-Horizon-DualSense-Python](https://github.com/HamzaYslmn/Forza-Horizon-DualSense-Python)
-4. ℹ️ Labeled issue [#6200](https://github.com/iv-org/invidious/issues/6200) in [iv-org/invidious](https://github.com/iv-org/invidious)
-5. ❗ Opened issue [#6200](https://github.com/iv-org/invidious/issues/6200) in [iv-org/invidious](https://github.com/iv-org/invidious)
+1. ❌ Closed PR [#11](https://github.com/ConfigHubPub/Database-Manager/pull/11) in [ConfigHubPub/Database-Manager](https://github.com/ConfigHubPub/Database-Manager)
+2. 🗣 Commented on [#92](https://github.com/HamzaYslmn/Forza-Horizon-DualSense-Python/issues/92#issuecomment-7467660680) in [HamzaYslmn/Forza-Horizon-DualSense-Python](https://github.com/HamzaYslmn/Forza-Horizon-DualSense-Python)
+3. 🗣 Commented on [#92](https://github.com/HamzaYslmn/Forza-Horizon-DualSense-Python/issues/92#issuecomment-7467488883) in [HamzaYslmn/Forza-Horizon-DualSense-Python](https://github.com/HamzaYslmn/Forza-Horizon-DualSense-Python)
+4. 🗣 Commented on [#92](https://github.com/HamzaYslmn/Forza-Horizon-DualSense-Python/issues/92#issuecomment-7467442266) in [HamzaYslmn/Forza-Horizon-DualSense-Python](https://github.com/HamzaYslmn/Forza-Horizon-DualSense-Python)
+5. ℹ️ Labeled issue [#6200](https://github.com/iv-org/invidious/issues/6200) in [iv-org/invidious](https://github.com/iv-org/invidious)
 <!--END_SECTION:activity-->
 
 </details>
