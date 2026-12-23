@@ -42,11 +42,11 @@
 ## :zap: Recent GitHub Activity
   
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#2601](https://github.com/ajayyy/SponsorBlock/issues/2601#issuecomment-7724951109) in [ajayyy/SponsorBlock](https://github.com/ajayyy/SponsorBlock)
-2. 🔒 Closed issue [#2601](https://github.com/ajayyy/SponsorBlock/issues/2601) in [ajayyy/SponsorBlock](https://github.com/ajayyy/SponsorBlock)
-3. ❗ Opened issue [#2601](https://github.com/ajayyy/SponsorBlock/issues/2601) in [ajayyy/SponsorBlock](https://github.com/ajayyy/SponsorBlock)
-4. ℹ️ Labeled issue [#46](https://github.com/FaserF/youtube-jellyfin/issues/46) in [FaserF/youtube-jellyfin](https://github.com/FaserF/youtube-jellyfin)
-5. ❗ Opened issue [#46](https://github.com/FaserF/youtube-jellyfin/issues/46) in [FaserF/youtube-jellyfin](https://github.com/FaserF/youtube-jellyfin)
+1. ℹ️ Labeled issue [#581](https://github.com/amaze-labs/IPMaze/issues/581) in [amaze-labs/IPMaze](https://github.com/amaze-labs/IPMaze)
+2. ❗ Opened issue [#581](https://github.com/amaze-labs/IPMaze/issues/581) in [amaze-labs/IPMaze](https://github.com/amaze-labs/IPMaze)
+3. 🗣 Commented on [#2601](https://github.com/ajayyy/SponsorBlock/issues/2601#issuecomment-7724951109) in [ajayyy/SponsorBlock](https://github.com/ajayyy/SponsorBlock)
+4. 🔒 Closed issue [#2601](https://github.com/ajayyy/SponsorBlock/issues/2601) in [ajayyy/SponsorBlock](https://github.com/ajayyy/SponsorBlock)
+5. ❗ Opened issue [#2601](https://github.com/ajayyy/SponsorBlock/issues/2601) in [ajayyy/SponsorBlock](https://github.com/ajayyy/SponsorBlock)
 <!--END_SECTION:activity-->
 
 </details>
