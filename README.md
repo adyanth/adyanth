@@ -42,11 +42,11 @@
 ## :zap: Recent GitHub Activity
   
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#581](https://github.com/amaze-labs/IPMaze/issues/581) in [amaze-labs/IPMaze](https://github.com/amaze-labs/IPMaze)
-2. ❗ Opened issue [#581](https://github.com/amaze-labs/IPMaze/issues/581) in [amaze-labs/IPMaze](https://github.com/amaze-labs/IPMaze)
-3. 🗣 Commented on [#2601](https://github.com/ajayyy/SponsorBlock/issues/2601#issuecomment-7724951109) in [ajayyy/SponsorBlock](https://github.com/ajayyy/SponsorBlock)
-4. 🔒 Closed issue [#2601](https://github.com/ajayyy/SponsorBlock/issues/2601) in [ajayyy/SponsorBlock](https://github.com/ajayyy/SponsorBlock)
-5. ❗ Opened issue [#2601](https://github.com/ajayyy/SponsorBlock/issues/2601) in [ajayyy/SponsorBlock](https://github.com/ajayyy/SponsorBlock)
+1. 🗣 Commented on [#634](https://github.com/amaze-labs/IPMaze/issues/634#issuecomment-8018133327) in [amaze-labs/IPMaze](https://github.com/amaze-labs/IPMaze)
+2. ℹ️ Labeled issue [#634](https://github.com/amaze-labs/IPMaze/issues/634) in [amaze-labs/IPMaze](https://github.com/amaze-labs/IPMaze)
+3. ❗ Opened issue [#634](https://github.com/amaze-labs/IPMaze/issues/634) in [amaze-labs/IPMaze](https://github.com/amaze-labs/IPMaze)
+4. 🗣 Commented on [#581](https://github.com/amaze-labs/IPMaze/issues/581#issuecomment-8017701135) in [amaze-labs/IPMaze](https://github.com/amaze-labs/IPMaze)
+5. 🗣 Commented on [#6370](https://github.com/usememos/memos/issues/6370#issuecomment-8012922220) in [usememos/memos](https://github.com/usememos/memos)
 <!--END_SECTION:activity-->
 
 </details>
