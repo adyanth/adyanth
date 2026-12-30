@@ -42,11 +42,11 @@
 ## :zap: Recent GitHub Activity
   
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#13562](https://github.com/firefly-iii/firefly-iii/issues/13562#issuecomment-8108099809) in [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii)
-2. 🗣 Commented on [#675](https://github.com/amaze-labs/IPMaze/issues/675#issuecomment-8099717963) in [amaze-labs/IPMaze](https://github.com/amaze-labs/IPMaze)
-3. ❗ Opened issue [#664](https://github.com/amaze-labs/IPMaze/issues/664) in [amaze-labs/IPMaze](https://github.com/amaze-labs/IPMaze)
-4. ℹ️ Labeled issue [#664](https://github.com/amaze-labs/IPMaze/issues/664) in [amaze-labs/IPMaze](https://github.com/amaze-labs/IPMaze)
-5. 🗣 Commented on [#634](https://github.com/amaze-labs/IPMaze/issues/634#issuecomment-8018133327) in [amaze-labs/IPMaze](https://github.com/amaze-labs/IPMaze)
+1. 🗣 Commented on [#37](https://github.com/Devily0204/echo-mt8167-installer/issues/37#issuecomment-8210379894) in [Devily0204/echo-mt8167-installer](https://github.com/Devily0204/echo-mt8167-installer)
+2. 🔒 Closed issue [#37](https://github.com/Devily0204/echo-mt8167-installer/issues/37) in [Devily0204/echo-mt8167-installer](https://github.com/Devily0204/echo-mt8167-installer)
+3. ❗ Opened issue [#37](https://github.com/Devily0204/echo-mt8167-installer/issues/37) in [Devily0204/echo-mt8167-installer](https://github.com/Devily0204/echo-mt8167-installer)
+4. 🗣 Commented on [#664](https://github.com/amaze-labs/IPMaze/issues/664#issuecomment-8192470524) in [amaze-labs/IPMaze](https://github.com/amaze-labs/IPMaze)
+5. 🗣 Commented on [#13562](https://github.com/firefly-iii/firefly-iii/issues/13562#issuecomment-8108099809) in [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii)
 <!--END_SECTION:activity-->
 
 </details>
